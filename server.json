@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getpliant/pliant",
+  "title": "Pliant",
+  "description": "Corporate spend, transactions, receipts and accounting with your Pliant account permissions.",
+  "version": "0.1.0",
+  "websiteUrl": "https://customer-api.getpliant.com/docs/mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/pliant-public/pliant-mcp-distribution/main/assets/pliant-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.getpliant.com/mcp"
+    }
+  ]
+}

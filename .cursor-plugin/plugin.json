@@ -1,0 +1,41 @@
+{
+  "name": "pliant",
+  "displayName": "Pliant",
+  "version": "0.1.0",
+  "description": "Work with Pliant corporate spend, transactions, receipts and accounting through your existing account permissions.",
+  "author": {
+    "name": "Pliant GmbH"
+  },
+  "homepage": "https://customer-api.getpliant.com/docs/mcp",
+  "repository": "https://github.com/pliant-public/pliant-mcp-distribution",
+  "license": "MIT",
+  "logo": "assets/pliant-icon.png",
+  "keywords": [
+    "pliant",
+    "finance",
+    "spend",
+    "receipts",
+    "accounting",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "mcp",
+    "finance",
+    "spend-management"
+  ],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "CLIENT_ID": {
+        "type": "string",
+        "title": "Pliant Cursor Client ID",
+        "description": "Copy the Cursor Client ID from Settings > MCP in Pliant. No client secret is needed."
+      }
+    },
+    "required": [
+      "CLIENT_ID"
+    ]
+  },
+  "mcpServers": "./mcp.json"
+}

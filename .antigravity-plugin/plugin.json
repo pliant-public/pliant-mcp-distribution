@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pliant",
+  "displayName": "Pliant",
+  "version": "0.1.0",
+  "description": "Work with Pliant corporate spend, transactions, missing receipts, cards and accounting data through your existing Pliant account permissions.",
+  "author": {
+    "name": "Pliant GmbH",
+    "url": "https://www.getpliant.com"
+  },
+  "homepage": "https://customer-api.getpliant.com/docs/mcp",
+  "repository": "https://github.com/pliant-public/pliant-mcp-distribution",
+  "license": "MIT",
+  "logo": "assets/pliant-icon.png",
+  "keywords": [
+    "pliant",
+    "finance",
+    "spend",
+    "receipts",
+    "accounting",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Which Pliant account and organization am I connected to?",
+    "Which of my transactions this month are missing receipts?",
+    "What did we spend on software last quarter, grouped by merchant and currency?"
+  ]
+}

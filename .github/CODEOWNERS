@@ -1,0 +1,17 @@
+# MCP maintainers own the repository. GitHub uses the last matching line.
+* @pliant-public/mcp-maintainers
+
+# Connection files and tool definitions need a TechOps or Security approval.
+# A changed endpoint redirects every listed user.
+/server.json @pliant-public/techops @pliant-public/security
+/mcp.json @pliant-public/techops @pliant-public/security
+/mcp_config.json @pliant-public/techops @pliant-public/security
+/.cursor-plugin/ @pliant-public/techops @pliant-public/security
+/.antigravity-plugin/ @pliant-public/techops @pliant-public/security
+/microsoft/ @pliant-public/techops @pliant-public/security
+/scripts/ @pliant-public/techops @pliant-public/security
+/.github/ @pliant-public/techops @pliant-public/security
+
+# The guard checks the README endpoint line, and the README and assets go into every listing.
+/README.md @pliant-public/techops @pliant-public/security
+/assets/ @pliant-public/techops @pliant-public/security

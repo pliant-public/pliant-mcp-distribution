@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pliant": {
+      "type": "http",
+      "url": "https://mcp.getpliant.com/mcp",
+      "auth": {
+        "CLIENT_ID": "${CLIENT_ID}"
+      }
+    }
+  }
+}

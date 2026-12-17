@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "pliant": {
+      "serverUrl": "https://mcp.getpliant.com/mcp",
+      "oauth": {
+        "clientId": "${PLIANT_CLIENT_ID}"
+      },
+      "variables": [
+        {
+          "name": "PLIANT_CLIENT_ID",
+          "title": "Pliant Antigravity Client ID",
+          "description": "Copy the Antigravity Client ID from Settings > MCP in Pliant. No client secret.",
+          "link": "https://customer-api.getpliant.com/docs/mcp-setup"
+        }
+      ]
+    }
+  }
+}
